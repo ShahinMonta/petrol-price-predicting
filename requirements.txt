@@ -1,0 +1,7 @@
+statsmodels
+autokeras
+tensorflow
+numpy
+matplotlib
+scikit-learn
+pandas
